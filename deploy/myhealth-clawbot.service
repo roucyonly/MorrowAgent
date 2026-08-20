@@ -1,0 +1,17 @@
+[Unit]
+Description=MyHealth Weixin ClawBot health companion
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/myhealth
+EnvironmentFile=/etc/myhealth/myhealth.env
+Environment=PYTHONPATH=/opt/myhealth/src
+ExecStart=/opt/myhealth/.venv/bin/python -m myhealth.clawbot_agent
+Restart=always
+RestartSec=10
+User=root
+
+[Install]
+WantedBy=multi-user.target

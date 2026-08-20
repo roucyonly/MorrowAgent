@@ -1,0 +1,10 @@
+[Unit]
+Description=Run MyHealth reminder decision check every 30 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+Unit=myhealth-rule-engine.service
+
+[Install]
+WantedBy=timers.target

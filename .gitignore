@@ -1,0 +1,11 @@
+.env
+aliyunAccessKey.txt
+健康计划背景.md
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.research/
+data/
+logs/
+*.tgz
